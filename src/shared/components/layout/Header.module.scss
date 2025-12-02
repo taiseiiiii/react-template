@@ -1,0 +1,20 @@
+.header {
+  background: var(--color-elements);
+  box-shadow: $shadow-sm;
+  padding: $spacing-md 0;
+}
+
+.container {
+  @include container;
+  @include flex-between;
+}
+
+.title {
+  h1 {
+    font-size: 1.2rem;
+
+    @include desktop {
+      font-size: 1.5rem;
+    }
+  }
+}
